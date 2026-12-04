@@ -1,6 +1,6 @@
 {
   "baseline_done": true,
-  "last_scrape": "2026-12-04T09:22:53.655693+00:00",
+  "last_scrape": "2026-12-04T20:03:24.165299+00:00",
   "jobs": {
     "robota::11115817": {
       "id": "robota::11115817",
@@ -945,6 +945,28 @@
       "platform": "robota.ua",
       "source_type": "robota",
       "first_seen": "2026-11-28T00:49:38.503167+00:00",
+      "is_new": true,
+      "delivered": false
+    },
+    "robota::11430799": {
+      "id": "robota::11430799",
+      "native_id": "11430799",
+      "title": "Trainee SAP Fiori & AI Developer",
+      "url": "https://robota.ua/company3011513/vacancy11430799",
+      "platform": "robota.ua",
+      "source_type": "robota",
+      "first_seen": "2026-12-04T20:03:24.165263+00:00",
+      "is_new": true,
+      "delivered": false
+    },
+    "robota::11430490": {
+      "id": "robota::11430490",
+      "native_id": "11430490",
+      "title": "Junior Data Specialist, м. Київ",
+      "url": "https://robota.ua/company477532/vacancy11430490",
+      "platform": "robota.ua",
+      "source_type": "robota",
+      "first_seen": "2026-12-04T20:03:24.165282+00:00",
       "is_new": true,
       "delivered": false
     }
