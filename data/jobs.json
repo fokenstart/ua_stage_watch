@@ -1,6 +1,6 @@
 {
   "baseline_done": true,
-  "last_scrape": "2026-12-14T23:52:03.400325+00:00",
+  "last_scrape": "2026-12-15T17:34:30.624546+00:00",
   "jobs": {
     "robota::11115817": {
       "id": "robota::11115817",
@@ -967,6 +967,17 @@
       "platform": "robota.ua",
       "source_type": "robota",
       "first_seen": "2026-12-04T20:03:24.165282+00:00",
+      "is_new": true,
+      "delivered": false
+    },
+    "robota::11440360": {
+      "id": "robota::11440360",
+      "native_id": "11440360",
+      "title": "Аналітик HR-процесів залучення та найму",
+      "url": "https://robota.ua/company13611309/vacancy11440360",
+      "platform": "robota.ua",
+      "source_type": "robota",
+      "first_seen": "2026-12-15T17:34:30.624515+00:00",
       "is_new": true,
       "delivered": false
     }
